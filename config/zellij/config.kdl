@@ -201,7 +201,7 @@ keybinds clear-defaults=true {
         bind "Alt k" { MoveFocus "up"; }
         bind "Alt l" { MoveFocusOrTab "right"; }
         bind "Alt o" { MoveTab "right"; }
-        bind "Alt t" { NewTab; SwitchToMode "normal"; }
+        // bind "Alt t" { NewTab; SwitchToMode "normal"; }
     }
     shared_except "locked" "move" {
         bind "Ctrl e" { SwitchToMode "move"; }
