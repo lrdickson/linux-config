@@ -567,6 +567,11 @@ load_plugins {
 // Default: default
 // 
 theme "my-theme2"
+
+// Advertise RGB support to applications started inside Zellij.
+env {
+    COLORTERM "truecolor"
+}
  
 // Choose the base input mode of zellij.
 // Default: normal

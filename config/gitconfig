@@ -6,20 +6,17 @@
 	hunk-header-decoration-style = cyan box
 	hunk-header-file-style = cyan
 	hunk-header-line-number-style = cyan
-[diff]
-	tool = nvimdiff
-[difftool]
-	prompt = false
-	trustExitCode = true
-	# keepBackup = false
-[difftool "nvimdiff"]
-	cmd = "nvim -d \"$LOCAL\" \"$REMOTE\""
+
+[core]
+	pager = delta
+
+[interactive]
+	diffFilter = delta --color-only
+
+[delta]
+	navigate = true    # use n and N to move between files
+	light = false      # set to true if you use a light terminal theme
+	side-by-side = false # removes the unified layout for side-by-side views
+
 [merge]
-	tool = nvimdiff
-[mergetool]
-	prompt = false
-	trustExitCode = true
-	# keepBackup = false
-	# keepTemporaries = false
-[mergetool "nvimdiff"]
-  layout = "LOCAL,BASE,REMOTE / MERGED"
+	conflictstyle = zdiff3
