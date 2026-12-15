@@ -18,12 +18,12 @@ keybinds preset="default" {
         bind "Alt c" { NewPane; }
         bind "Alt [" { PreviousSwapLayout; }
         bind "Alt ]" { NextSwapLayout; }
-        // bind "Alt /" {
-        //     LaunchOrFocusPlugin "zellij_forgot" {
-        //         floating true
-        //         move_to_focused_tab true
-        //     }
-        // }
+        bind "Alt /" {
+            LaunchOrFocusPlugin "zellij_forgot" {
+                floating true
+                move_to_focused_tab true
+            }
+        }
         bind "Alt h" { MoveFocusOrTab "left"; }
         bind "Alt j" { MoveFocus "down"; }
         bind "Alt k" { MoveFocus "up"; }
