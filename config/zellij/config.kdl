@@ -48,6 +48,9 @@ keybinds preset="default" {
         bind "Alt Shift r" { SwitchToMode "normal"; }
     }
 }
+
+live_view_release_key "Esc Esc"
+
 themes {
     my-theme1 {
         text_unselected {
