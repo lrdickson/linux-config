@@ -91,6 +91,7 @@ path add /nix/var/nix/profiles/default/bin
 path add ~/node_modules/.bin
 path add ~/.local/bin
 path add ~/.cargo/bin
+path add ~/go/bin
 
 $env.EDITOR = "hx"
 
